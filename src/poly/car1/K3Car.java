@@ -1,0 +1,19 @@
+package poly.car1;
+
+public class K3Car implements Car{
+
+    @Override
+    public void startEngine() {
+        System.out.println("Model3Car.startEngine");
+    }
+
+    @Override
+    public void offEngine() {
+        System.out.println("Model3Car.offEngine");
+    }
+
+    @Override
+    public void pressAccerlator() {
+        System.out.println("Model3Car.pressAccerlator");
+    }
+}
